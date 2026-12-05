@@ -20,7 +20,7 @@
 <li><strong>Match the companion to the occasion</strong><br />Share relevant details about the type of outing so the service can suggest a suitable match in terms of communication style and local knowledge.</li>
 <li><strong>Clarify practical arrangements</strong><br />Discuss duration, meeting locations, transportation preferences, and any specific requirements. Established providers typically offer structured processes that protect everyone involved.</li>
 </ol>
-<p dir="auto">When researching a <strong><a href="https://escortgirlmalay.asia/" target="_blank" rel="noopener noreferrer nofollow">discreet social companion in KL</a></strong>, consider services that consistently emphasise professionalism, discretion, and clear client guidelines.</p>
+<p dir="auto">When researching a <strong><a href="https://escortgirlmalay.info/" target="_blank" rel="noopener noreferrer nofollow">discreet social companion in KL</a></strong>, consider services that consistently emphasise professionalism, discretion, and clear client guidelines.</p>
 <h3 dir="auto">Recommendations for a Smooth and Private Experience</h3>
 <ul dir="auto">
 <li>Choose well-known public meeting locations such as hotel lobbies or established restaurants.</li>
