@@ -20,7 +20,7 @@
 <li><strong>Match the companion to your plans</strong><br />Share details about the type of evening you have in mind—dining, cultural, or general exploration—so the service can suggest a suitable match in terms of communication style and local knowledge.</li>
 <li><strong>Confirm practical details</strong><br />Discuss duration, meeting points, transportation preferences, and any specific requirements. Established providers typically offer structured processes that protect everyone involved.</li>
 </ol>
-<p dir="auto">One option for those seeking a <strong><a href="https://escortgirlmalay.asia/" target="_blank" rel="noopener noreferrer nofollow">Companion for Night Out</a></strong> is to explore platforms that maintain professional standards and focus on client comfort and discretion.</p>
+<p dir="auto">One option for those seeking a <strong><a href="https://escortgirlmalay.info/" target="_blank" rel="noopener noreferrer nofollow">Companion for Night Out</a></strong> is to explore platforms that maintain professional standards and focus on client comfort and discretion.</p>
 <h3 dir="auto">Practical Tips for a Smooth Evening</h3>
 <ul dir="auto">
 <li>Arrange to meet in well-known public locations such as hotel lobbies, major shopping centres, or established restaurants.</li>
